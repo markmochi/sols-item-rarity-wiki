@@ -10,13 +10,13 @@ The v1.7.2 gameplay options do not change these default weights. `equipmentOnlyR
 |---|---:|---:|---:|---:|---:|---:|
 | Wooden sword and tools | 50 | 35 | 15 | — | — | — | — |
 | Stone sword and tools; leather armor | 40 | 35 | 20 | 5 | — | — | — |
-| Copper equipment — 1.21.11 only | 35 | 35 | 22 | 7 | 1 | — | — |
+| Copper equipment — 1.21.11 and 26.1+ | 35 | 35 | 22 | 7 | 1 | — | — |
 | Iron equipment; chainmail; shield | 30 | 30 | 25 | 12 | 3 | — | — |
 | Golden equipment; bow | 25 | 30 | 25 | 15 | 5 | — | — |
 | Diamond equipment | 20 | 25 | 25 | 20 | 8 | 2 | — |
 | Netherite equipment | — | 23 | 30 | 26 | 15 | 5 | 1 |
 
-“Tools” means pickaxe, axe, shovel, and hoe. Spears in 1.21.11 follow their matching material row.
+“Tools” means pickaxe, axe, shovel, and hoe. Spears in 1.21.11 and 26.1+ follow their matching material row.
 
 ## Special equipment
 
@@ -24,7 +24,7 @@ The v1.7.2 gameplay options do not change these default weights. `equipmentOnlyR
 |---|---:|---:|---:|---:|---:|---:|
 | Crossbow | 20 | 25 | 30 | 18 | 7 | — | — |
 | Trident | — | — | 20 | 30 | 30 | 15 | 5 |
-| Mace — 1.21.1 and 1.21.11 | — | 30 | 28 | 22 | 12 | 6 | 2 |
+| Mace — 1.21.1, 1.21.11, and 26.1+ | — | 30 | 28 | 22 | 12 | 6 | 2 |
 | Turtle Helmet | — | — | 25 | 35 | 25 | 12 | 3 |
 
 ## Automatic pool for unlisted equipment

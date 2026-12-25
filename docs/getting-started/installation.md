@@ -4,17 +4,20 @@ Sol's Item Rarity must match your **exact Minecraft version and mod loader**. It
 
 ## Choose the correct build
 
-| Minecraft | Loader | Minimum loader | Java |
-|---|---|---:|---:|
-| 1.16.5 | Forge | 36.2.0 | 8 |
-| 1.20.1 | Forge | 47.0.0 | 17 |
-| 1.21.1 | NeoForge | 21.1.1 | 21 |
-| 1.21.11 | NeoForge | 21.11.42 | 21 |
+| Minecraft | Loader | Minimum loader | Java | Latest version |
+|---|---|---:|---:|---:|
+| 1.16.5 | Forge | 36.2.0 | 8 | 1.7.2 |
+| 1.20.1 | Forge | 47.0.0 | 17 | 1.7.2 |
+| 1.21.1 | NeoForge | 21.1.1 | 21 | 1.7.2 |
+| 1.21.11 | NeoForge | 21.11.42 | 21 | 1.7.3 |
+| 26.1 (26.1–26.1.2) | NeoForge | 26.1.0 | 25 | 1.7.3 |
+| 26.2 | NeoForge | 26.2.0.95 | 25 | 1.7.3 |
+| 26.3 | NeoForge | 26.3.0.119 | 25 | 1.7.3 |
 
-All four current builds report **Sol's Item Rarity v1.7.2**. Download the matching file from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sols-item-rarity/files/all) or [Modrinth](https://modrinth.com/mod/sols-item-rarity/versions).
+Download the matching file from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sols-item-rarity/files/all) or [Modrinth](https://modrinth.com/mod/sols-item-rarity/versions).
 
 !!! warning "Do not mix close-looking versions"
-    The 1.21.1 and 1.21.11 builds use different game APIs and resources. Use the dedicated 1.21.11 JAR on 1.21.11 even if another build appears to accept a broad version range.
+    Each modern Minecraft release (1.21.1, 1.21.11, 26.1, 26.2, and 26.3) uses different game APIs and pack formats. Always install the JAR built for your exact Minecraft version line (the 26.1 JAR supports 26.1, 26.1.1, and 26.1.2).
 
 ## Single-player
 
@@ -22,7 +25,7 @@ All four current builds report **Sol's Item Rarity v1.7.2**. Download the matchi
 2. Start the game once, then close it.
 3. Place the matching Sol's Item Rarity JAR in the instance's `mods` folder.
 4. Start Minecraft and open **Mods** from the title screen.
-5. Confirm that **solsItemRarity** appears and reports version `1.7.2`.
+5. Confirm that **solsItemRarity** appears and reports the installed version (`1.7.3` on 1.21.11 / 26.1+, or `1.7.2` on 1.16.5 / 1.20.1 / 1.21.1).
 6. Enter a world and hold a weapon or tool. Its tooltip should gain a rarity line.
 
 ## Multiplayer server
@@ -36,9 +39,9 @@ All four current builds report **Sol's Item Rarity v1.7.2**. Download the matchi
 
 The network protocol expects Item Rarity on both sides. A missing or incompatible client build can prevent connection.
 
-## Updating to v1.7.2
+## Updating to v1.7.3 / v1.7.2
 
-Replace the old Item Rarity JAR with the matching v1.7.2 build on the server and every client. Back up your world and config first. Update command scripts to use `/sol itemrarity ...`; `/solsrarity` and `/sr` no longer work.
+Replace the old Item Rarity JAR with the matching build on the server and every client. Back up your world and config first. On 1.21.11 and 26.1+, v1.7.3 restores the classic 1.20.1 tooltip border and rarity tinted background style automatically with no config migration needed. If upgrading from before v1.7.2, update command scripts to use `/sol itemrarity ...` since `/solsrarity` and `/sr` were removed.
 
 The new `treatAllToolsAsWeapons`, `equipmentOnlyRarities`, and `disableHotbarRarityBorders` settings default to `false`. Existing rarity rolls and utility perks do not need to be rerolled for the update.
 

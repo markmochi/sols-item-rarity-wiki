@@ -8,7 +8,7 @@ These values belong to Item Rarity and are applied **before** the rarity multipl
 |---|---:|---:|---|
 | Wooden Sword | 0.20 | 0.02 | — |
 | Stone Sword | 0.30 | 0.03 | — |
-| Copper Sword — 1.21.11 | 0.40 | 0.04 | — |
+| Copper Sword — 1.21.11 and 26.1+ | 0.40 | 0.04 | — |
 | Iron Sword | 0.50 | 0.05 | — |
 | Golden Sword | 0.40 | 0.08 | — |
 | Diamond Sword | 0.80 | 0.08 | — |
@@ -16,9 +16,9 @@ These values belong to Item Rarity and are applied **before** the rarity multipl
 | Bow | 0.50 | — | General attack damage, not projectile damage |
 | Crossbow | 0.70 | — | General attack damage, not projectile damage |
 | Trident | 1.00 | 0.08 | — |
-| Mace — 1.21.1 and 1.21.11 | 1.20 | 0.02 | — |
+| Mace — 1.21.1, 1.21.11, and 26.1+ | 1.20 | 0.02 | — |
 
-The seven 1.21.11 spears mirror the corresponding sword material values.
+The seven 1.21.11 and 26.1+ spears mirror the corresponding sword material values.
 
 ## Armor
 
@@ -28,7 +28,7 @@ Abbreviations: **A** Armor, **T** Toughness, **H** Health, **S** Movement Speed,
 |---|---|---|---|---|
 | Leather | A .2, H .5 | A .3, H 1 | A .25, H .75 | A .15, S 1% |
 | Chainmail | A .3, H .75 | A .5, H 1.5 | A .4, H 1 | A .25, S 1% |
-| Copper — 1.21.11 | A .35, T .05, H .85 | A .55, T .1, H 1.75 | A .45, T .08, H 1.25 | A .28, S 1% |
+| Copper — 1.21.11 and 26.1+ | A .35, T .05, H .85 | A .55, T .1, H 1.75 | A .45, T .08, H 1.25 | A .28, S 1% |
 | Iron | A .4, T .1, H 1 | A .6, T .2, H 2 | A .5, T .15, H 1.5 | A .3, S 1% |
 | Gold | A .3, L .5, H .75 | A .5, L 1, H 1.5 | A .4, L .75, H 1 | A .25, L .5, S 2% |
 | Diamond | A .6, T .3, H 1.5 | A 1, T .5, H 3 | A .8, T .4, H 2 | A .5, T .2, S 2% |

@@ -12,7 +12,7 @@ SetID rules still respect `equipmentOnlyRarities`: an excluded non-equipment ite
     /give @p minecraft:diamond_sword{SetID:"boss_drop"} 1
     ```
 
-=== "Minecraft 1.21.1 / 1.21.11"
+=== "Minecraft 1.21.1 / 1.21.11 / 26.1+"
 
     ```mcfunction
     /give @p minecraft:diamond_sword[minecraft:custom_data={SetID:"boss_drop"}] 1

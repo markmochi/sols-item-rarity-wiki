@@ -39,7 +39,7 @@ Rarity borders stay hidden when the normal hotbar is hidden in Spectator Mode. T
 
 ## Rarity frame styles
 
-The 1.21.11 build includes its own tooltip frame textures. The other builds create matching rarity treatments through their version's rendering system.
+As of v1.7.3, the 1.21.11 and 26.1–26.3 builds use vanilla-proportioned rarity tooltip backgrounds and 1px inner border gradients matching the classic 1.20.1 and 1.21.1 presentation across every rarity tier.
 
 <div class="frame-gallery">
   <div class="frame-sample frame-sample--uncommon"><span class="rarity-uncommon">UNCOMMON</span></div>

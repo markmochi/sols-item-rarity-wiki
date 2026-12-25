@@ -9,7 +9,10 @@ Choose a Minecraft version and enter an item ID. The lookup shows its built-in f
         <option value="1.16.5">1.16.5 — Forge</option>
         <option value="1.20.1">1.20.1 — Forge</option>
         <option value="1.21.1">1.21.1 — NeoForge</option>
-        <option value="1.21.11" selected>1.21.11 — NeoForge</option>
+        <option value="1.21.11">1.21.11 — NeoForge</option>
+        <option value="26.1">26.1 — NeoForge</option>
+        <option value="26.2">26.2 — NeoForge</option>
+        <option value="26.3" selected>26.3 — NeoForge</option>
       </select>
     </label>
     <label>Item ID or name
@@ -60,6 +63,9 @@ This does not always mean “no rarity.” Recognized modded weapons, armor, shi
 | 1.20.1 | 597 | 59 |
 | 1.21.1 | 665 | 60 |
 | 1.21.11 | 798 | 76 |
+| 26.1 | 832 | 76 |
+| 26.2 | 863 | 76 |
+| 26.3 | 923 | 76 |
 
 Five Sol's Relic System items receive integration rarities separately and therefore are not included in the fixed-entry counts above.
 

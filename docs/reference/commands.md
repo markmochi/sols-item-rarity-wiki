@@ -10,7 +10,7 @@ In v1.7.2, every command uses `/sol itemrarity ...`. The old `/solsrarity` and `
 | `/sol itemrarity info` | Operator / gamemaster | Show mod version, loaded assignment count, tiers, and feature summary |
 | `/sol itemrarity help` | Operator / gamemaster | Show the in-game command and config summary |
 
-Forge builds and 1.21.1 use permission level 2. The 1.21.11 build uses the equivalent gamemaster permission.
+Forge builds and 1.21.1 use permission level 2. The 1.21.11 and 26.1–26.3 builds use the equivalent gamemaster permission.
 
 ## What reload changes
 

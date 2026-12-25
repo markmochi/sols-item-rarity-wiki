@@ -1,7 +1,7 @@
 site_name: Sol's Item Rarity
 site_description: The official player handbook for rarity rolls, equipment bonuses, utility perks, and server configuration.
 site_url: https://markmochi.github.io/sols-item-rarity-wiki/
-copyright: Sol's Item Rarity v1.7.2 Player Handbook
+copyright: Sol's Item Rarity v1.7.3 Player Handbook
 
 theme:
   name: material

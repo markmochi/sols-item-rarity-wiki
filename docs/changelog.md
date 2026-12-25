@@ -11,7 +11,36 @@ Follow the major gameplay additions, balance changes, compatibility improvements
 
 <article class="release-entry release-entry--latest" markdown>
 
-<div class="release-entry__meta"><span class="release-entry__version">v1.7.2</span><time datetime="2026-10-09">October 9, 2026</time><span class="release-entry__badge">Latest</span></div>
+<div class="release-entry__meta"><span class="release-entry__version">v1.7.3</span><time datetime="2026-12-26">December 26, 2026</time><span class="release-entry__badge">Latest</span></div>
+
+## Minecraft 26.1, 26.2, and 26.3 support and classic tooltip restoration
+
+Version 1.7.3 brings Sol's Item Rarity to **NeoForge 26.1** (26.1, 26.1.1, 26.1.2), **NeoForge 26.2**, and **NeoForge 26.3**, and updates **NeoForge 1.21.11** to restore the classic 1.20.1 tooltip border and rarity tinted background style.
+
+### Downloads
+
+<div class="release-downloads">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/sols-item-rarity/files/all"><strong>CurseForge</strong><span>Choose v1.7.3 for NeoForge 1.21.11, 26.1, 26.2, or 26.3</span></a>
+  <a href="https://modrinth.com/mod/sols-item-rarity/versions"><strong>Modrinth</strong><span>Choose v1.7.3 for NeoForge 1.21.11, 26.1, 26.2, or 26.3</span></a>
+</div>
+
+### Additions
+
+- Added official NeoForge support for Minecraft **26.1** (26.1, 26.1.1, 26.1.2), **26.2**, and **26.3**.
+- Added default rarity tiers for new vanilla items introduced in 26.1, 26.2, and 26.3 (as well as earlier updates since 1.21.1), balanced around how rare or hard each item is to obtain, including copper gear and blocks, spears, nautilus and horse armor, bundles, harnesses, explorer maps, music discs, golden dandelion, sulfur and cinnabar blocks, poplar wood, and cushions.
+
+### Fixes
+
+- Removed the thick tooltip frame on 1.21.11 and 26.1+ and restored the classic tooltip border style from 1.20.1 across all rarity tiers.
+- Restored rarity tinted tooltip backgrounds and inner border gradients so every rarity tier matches its own color theme instead of showing the default vanilla purple tooltip box.
+- Fixed the hotbar border toggle setting so turning off hotbar rarity borders no longer affects item tooltips.
+- Fixed static border mode so it keeps the clean rarity tinted tooltip without drawing extra animated overlays.
+
+</article>
+
+<article class="release-entry" markdown>
+
+<div class="release-entry__meta"><span class="release-entry__version">v1.7.2</span><time datetime="2026-10-09">October 9, 2026</time></div>
 
 ## Formatted names and optional equipment modes
 
