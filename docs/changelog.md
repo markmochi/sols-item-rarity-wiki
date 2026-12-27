@@ -11,7 +11,38 @@ Follow the major gameplay additions, balance changes, compatibility improvements
 
 <article class="release-entry release-entry--latest" markdown>
 
-<div class="release-entry__meta"><span class="release-entry__version">v1.7.3</span><time datetime="2026-12-26">December 26, 2026</time><span class="release-entry__badge">Latest</span></div>
+<div class="release-entry__meta"><span class="release-entry__version">v1.7.4</span><time datetime="2026-12-27">December 27, 2026</time><span class="release-entry__badge">Latest</span></div>
+
+## Equipment bonus fixes, tool perk safety, and unified 1.16.5 through 26.3 parity
+
+Version 1.7.4 brings every supported Minecraft edition (**Forge 1.16.5**, **Forge 1.20.1**, and **NeoForge 1.21.1, 1.21.11, 26.1, 26.2, and 26.3**) onto one unified release with equipment stat fixes, tool perk protections, hotbar display fixes, and improved multiplayer compatibility with Sol's Relic System.
+
+### Downloads
+
+<div class="release-downloads">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/sols-item-rarity/files/all"><strong>CurseForge</strong><span>Choose v1.7.4 for your Minecraft version and loader</span></a>
+  <a href="https://modrinth.com/mod/sols-item-rarity/versions"><strong>Modrinth</strong><span>Choose v1.7.4 for your Minecraft version and loader</span></a>
+</div>
+
+### Fixes
+
+* Fixed the hotbar border toggle setting on Forge 1.20.1 and NeoForge 1.21.1 so turning off hotbar rarity borders hides hotbar borders properly without disabling item tooltip borders.
+* Fixed `/sol itemrarity info` showing an outdated mod version number on 26.1, 26.2, and 26.3.
+* Fixed `/sol itemrarity reload` clearing special item rarities added by companion mods like Sol's Relic System.
+* Improved Sol's Relic System stat compatibility in multiplayer so Item Rarity respects the server's Relic System settings and stays active when Relic System is turned off.
+* Fixed animal armor (such as horse, wolf, and nautilus armor), carved pumpkins, and mob heads being treated as wearable player armor.
+* Fixed shields and netherite weapons not receiving their configured rarity armor and knockback resistance bonuses while held.
+* Fixed armor rarity bonuses such as Max Health, Movement Speed, and Luck applying while held in your hands instead of only when worn, and ensured health and old stat bonuses update cleanly when unequipping gear or disabling stat bonuses.
+* Fixed Vein Miner, Timber, Excavation, and area tool perks continuing to break or modify blocks after your tool breaks, and ensured right click tool perks respect Adventure mode and protected areas.
+* Fixed the held item name above the hotbar sitting too low in Survival mode and too high in Creative mode.
+* Improved performance when checking regular stackable blocks and items in inventories.
+* Added the in game config screen button in the Mods menu on NeoForge 1.21.1 and NeoForge 1.21.11.
+
+</article>
+
+<article class="release-entry" markdown>
+
+<div class="release-entry__meta"><span class="release-entry__version">v1.7.3</span><time datetime="2026-12-26">December 26, 2026</time></div>
 
 ## Minecraft 26.1, 26.2, and 26.3 support and classic tooltip restoration
 

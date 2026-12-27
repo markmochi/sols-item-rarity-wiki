@@ -65,7 +65,7 @@ A fixed display rule and a stored random roll can overlap. Utility perks use the
 
 ## Why do shield or weapon knockback values show but not work?
 
-In v1.7.2, shield armor/knockback fields and knockback resistance placed on a weapon can be displayed, but those bonuses work only on worn armor. This is a known limitation.
+Update to v1.7.4. Earlier builds only applied armor and knockback resistance bonuses on worn armor; v1.7.4 applies configured armor and knockback resistance bonuses on held shields and weapons as well.
 
 ## Why does a bow's Attack Damage not increase arrow damage?
 

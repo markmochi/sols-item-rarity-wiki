@@ -49,9 +49,9 @@
 ## Latest release
 
 <div class="loot-card loot-card--gold release-preview">
-  <span class="loot-card__kicker">Latest drop · December 26, 2026</span>
-  <h3>Sol's Item Rarity v1.7.3</h3>
-  <p>Adds official NeoForge support for Minecraft 26.1, 26.2, and 26.3 with full rarity coverage for new vanilla items, restores the classic 1.20.1 tooltip border and rarity tinted backgrounds on 1.21.11 and 26.1+, and fixes the hotbar border toggle and static border mode.</p>
+  <span class="loot-card__kicker">Latest drop · December 27, 2026</span>
+  <h3>Sol's Item Rarity v1.7.4</h3>
+  <p>Unified release across Forge 1.16.5, Forge 1.20.1, and NeoForge 1.21.1 through 26.3. Fixes held shield and netherite weapon bonuses, prevents armor bonuses from applying while held in hand, fixes tool perks continuing after a tool breaks, fixes hotbar item name positioning, and improves multiplayer Sol's Relic System compatibility.</p>
   <p><a href="changelog/">Open the complete release timeline →</a></p>
   <p><a href="https://www.curseforge.com/minecraft/mc-mods/sols-item-rarity/files/all">Download on CurseForge →</a> · <a href="https://modrinth.com/mod/sols-item-rarity/versions">Download on Modrinth →</a></p>
 </div>

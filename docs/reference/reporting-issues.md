@@ -16,7 +16,7 @@ A useful report lets someone reproduce the same problem without guessing. Use th
 |---|---|
 | Minecraft version | `1.20.1` |
 | Loader and version | `Forge 47.2.0` |
-| Item Rarity version | `1.7.2` |
+| Item Rarity version | `1.7.4` |
 | Environment | Single-player or dedicated server |
 | Other mods | Names and exact versions; state whether Sol's Relic System is installed |
 | Steps | Numbered actions starting before the problem |

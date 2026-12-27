@@ -37,10 +37,7 @@ Abbreviations: **A** Armor, **T** Toughness, **H** Health, **S** Movement Speed,
 Other defaults:
 
 - Turtle Helmet: `+0.5 Armor`, `+2 Health`
-- Shield: `+0.5 Armor`, `+10% Knockback Resistance` configured
-
-!!! warning "Current v1.7.2 shield limitation"
-    Shield armor and knockback values can display in the tooltip, but these bonuses apply only to worn armor. A knockback-resistance field on a sword or spear has the same limitation.
+- Shield: `+0.5 Armor`, `+10% Knockback Resistance` while held (fixed in v1.7.4)
 
 ## Automatic modded-equipment packages
 
@@ -56,7 +53,7 @@ When recognized equipment has no item or SetID package, it can receive:
 | Chest armor | +0.25 armor, +1 health, +0.10 toughness |
 | Leg armor | +0.20 armor, +0.75 health |
 | Boots | +0.10 armor, +1% movement speed |
-| Shield | Nominal +0.20 armor and +5% KB resistance; subject to the shield limitation |
+| Shield | +0.20 armor and +5% KB resistance while held |
 | Utility tool | By default, no automatic combat package; with `treatAllToolsAsWeapons = true`, +0.50 damage and +0.05 attack speed alongside utility perks |
 
 Name-detected weapons such as guns, staves, or scythes can receive a rarity without matching one of these automatic packages. A server owner can add their stats explicitly.
